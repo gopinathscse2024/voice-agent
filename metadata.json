@@ -1,0 +1,6 @@
+{
+  "name": "Aura Assistant",
+  "description": "Hybrid Offline & Cloud AI Voice Assistant powered by NVIDIA NIM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
